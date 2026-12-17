@@ -1,0 +1,27 @@
+# macOS system files
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+
+# Testing cache
+.pytest_cache/
+
+# Editor settings
+.vscode/
+
+# Dependencies
+node_modules/
