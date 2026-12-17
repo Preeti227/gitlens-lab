@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GitLens Lab</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GitLens Lab</h1>
+        <p>Learn Git through interactive visualisation.</p>
+    </header>
+
+    <main>
+
+        <section id="repository-info">
+            <h2>Repository Information</h2>
+            <p>Current Branch: <span id="current-branch">main</span></p>
+            <p>Total Commits: <span id="commit-count">0</span></p>
+        </section>
+
+        <section id="git-graph">
+            <h2>Git Commit Graph</h2>
+            <div id="graph-container"></div>
+        </section>
+
+        <section id="terminal">
+            <h2>Git Terminal</h2>
+
+            <div id="terminal-output">
+                Welcome to GitLens Lab.
+            </div>
+
+            <input
+                type="text"
+                id="command-input"
+                placeholder="Enter a Git command..."
+            >
+
+            <button id="run-button">Run Command</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
